@@ -27,3 +27,8 @@ The program compares both selections and displays the result as a **win, loss, o
  Variables and Data Types
  Random Number Generation
  Basic Game Logic
+
+
+
+ This is treh Basic Snalke water Gun Game made with Python using The Diiferent concept of Python this is A Good practice project for a begibnner to make their grip on the Python for a Starter of this Field But not that Much good to add in your resume 
+ so, For resume make your own Project whoch is you Made by yourt Cursity 
